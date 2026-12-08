@@ -44,7 +44,7 @@ const MODEL_MAPPING = {
   'model': 'deepseek-ai/deepseek-v4-flash-0731',
   'model': 'z-ai/glm-5.2',
   'model': 'moonshotai/kimi-k2.7-code',
-  'model': 'moonshotai/kimi-k3',
+  'model': 'moonshotai/kimi-k3.1-pro',
   'model': 'z-ai/glm-5.3',
   'model': 'z-ai/glm-5.3-flash'
 };
